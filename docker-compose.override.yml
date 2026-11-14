@@ -1,7 +1,0 @@
-# moirai: run the frontend built from this checkout by tools/rbuild.sh
-# instead of the code baked into the upstream image.
-services:
-  frontend:
-    user: "0"
-    volumes:
-      - /mnt/storage/krisyotam/work/shadowbroker/frontend-app:/app
